@@ -1,0 +1,57 @@
+.overlay-text {
+    background: rgba(221, 157, 17, 0.968);
+    color: rgb(36, 15, 196);
+    padding: 10px;
+}
+
+.overlay-text {
+    color: black;
+}
+
+/* черный фон сайта */
+body {
+    background-color: rgba(226, 160, 18, 0.968);
+}
+
+a {
+    font-size: 40px;
+}
+
+td {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+}
+
+td:first-child {
+    background-color: red;
+}
+
+td:nth-child(2) {
+    background-color: blue;
+}
+
+td:nth-child(3) {
+    background-color: green;
+}
+
+td:last-child {
+    background-color: rgb(139, 156, 25);
+}
+
+.text-block {
+    margin-left: 20px;
+}
+
+.bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.menu__link {
+    margin-right: 20px;
+}
